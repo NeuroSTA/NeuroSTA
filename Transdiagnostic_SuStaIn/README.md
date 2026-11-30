@@ -42,7 +42,7 @@ Dependency installation was not timed during the original analysis. On a current
 
 ## Local configuration
 
-Run all commands from the repository root. The default project root is the current working directory. Paths can be changed without editing any script:
+From the NeuroSTA repository root, run cd Transdiagnostic_SuStaIn. Run the commands below from this directory. If you set SUSTAIN_PROJECT_DIR, point it to your analysis directory containing the numbered R scripts and HPC_Scripts/.
 
 ```bash
 export SUSTAIN_PROJECT_DIR=/path/to/local/project
@@ -75,14 +75,14 @@ Group coding used for derived diagnosis files is:
 | SSD | 4 and 5 |
 | ANX | 8 |
 
-## Sample characteristics and Table 1
+## Sample characteristics
 
 
 ```bash
 Rscript 01_Sample_Characteristics.R
 ```
 
-The script creates one combined Table 1 for HC, MDD, BD, SZ, and ANX. It writes the main table and supporting sheets to:
+The script summarizes demographic and clinical characteristics for healthy controls and the MDD, BD, SSD, and ANX groups. The manuscript reports these characteristics in Supplementary Table S1. It writes the main table and supporting sheets to:
 
 ```text
 Output Scripte/Sample_Characteristics/
